@@ -1,0 +1,1 @@
+# Samsung-galaxy-M02s-custom-ROM
